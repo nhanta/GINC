@@ -1,0 +1,5 @@
+exp=Experiment B
+cohort=HGDP chromosome 7
+region=chr7:102089045-105089044
+data_name=HGDP_chr7_50Kb_OMNI_missing.imputed
+recipe_tag=nested_ginc

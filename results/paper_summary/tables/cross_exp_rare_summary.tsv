@@ -1,0 +1,5 @@
+exp	title	n_rare	mean_dr2_pp	mean_diqs_pp	n_pos_dr2	n_neg_dr2	n_pos_diqs	min_dr2_pp	max_dr2_pp
+a	Exp A (matched)	16090	0.284456	0.169443	6	3	9	-0.162839	0.757501
+b	Exp B (mild)	17971	2.18764	0.0455976	9	0	6	0.171229	6.33104
+c	Exp C (strong)	7241	0.34964	0.195324	9	0	8	0.0569051	0.753516
+d	Exp D (strong, chr20)	4078	0.330166	0.20968	7	2	9	-0.0920417	0.789689

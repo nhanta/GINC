@@ -1,0 +1,9 @@
+__pycache__/
+*.pyc
+build/
+*.so
+*.egg-info/
+examples/expB_mini/out*/
+src/other_tools/bin/
+src/other_tools/genetic-map/
+src/logs/

@@ -1,0 +1,20 @@
+% Supplementary note — offline softblend α ablation (paper_boost60).
+% Canonical SI hook: docs/paper/si_exp_c.tex §S4.
+\section*{Supplementary note: softblend $\alpha$ reblend ablation}
+\label{sec:si-boost60-ablation}
+
+To check that Prefer-DS softblend on the refine set~$Q$ drives the rare-bin
+dosage lift rather than an opaque export artefact, we reblend existing
+Prefer-DS haplotype/dosage sidecars offline to alternate $\alpha$ values
+(including $\alpha{\to}0$, which restores the classical template on~$Q$) and
+re-run Job~C rare-bin site-mean dosage $R^2$ without touching Experiment~A--D
+baseline tables. Representative cells are Experiment~C IMPUTE5$\times$Beagle
+($\alpha_{\mathrm{src}}=0.12$) and Experiment~B Beagle$\times$Beagle
+($\alpha_{\mathrm{src}}=0.5$).
+
+\input{tables/tab_ablation_alpha.tex}
+
+A collapse of rare $\Delta R^2$ to $+0.00$\,pp at $\alpha{\to}0$, with
+$\alpha{=}0.25$ recovering about $+0.55$\,pp on Experiment~C and
+$\alpha{=}0.50$ slightly negative, is the mechanism check expected for
+softblend export. Outputs live under \texttt{results/paper\_boost60/ablation/}.

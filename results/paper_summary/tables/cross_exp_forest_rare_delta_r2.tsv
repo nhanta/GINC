@@ -1,0 +1,37 @@
+exp	imputer	phaser	dr2_pp	lo	hi	diqs_pp	cell
+a	beagle	beagle	0.692213	0.5792	0.820345	0.0793043	Beagle 5.5 / Beagle
+a	beagle	eagle	0.757501	0.638902	0.876133	0.0676867	Beagle 5.5 / Eagle
+a	beagle	shapeit	0.733952	0.631974	0.845033	0.0674816	Beagle 5.5 / SHAPEIT
+a	impute	beagle	0.233317	0.146032	0.311925	0.30949	IMPUTE5 / Beagle
+a	impute	eagle	0.340708	0.243794	0.43683	0.225041	IMPUTE5 / Eagle
+a	impute	shapeit	0.253547	0.163111	0.346419	0.257389	IMPUTE5 / SHAPEIT
+a	minimac	beagle	-0.148579	-0.179542	-0.120301	0.200527	Minimac4 / Beagle
+a	minimac	eagle	-0.162839	-0.221828	-0.104725	0.12714	Minimac4 / Eagle
+a	minimac	shapeit	-0.139713	-0.199707	-0.0835082	0.19093	Minimac4 / SHAPEIT
+b	beagle	beagle	6.33104	6.12059	6.53503	0	Beagle 5.5 / Beagle
+b	beagle	eagle	0.274163	0.216272	0.339013	0.119209	Beagle 5.5 / Eagle
+b	beagle	shapeit	0.474371	0.430754	0.530614	0	Beagle 5.5 / SHAPEIT
+b	impute	beagle	6.31295	6.09409	6.52166	0.229607	IMPUTE5 / Beagle
+b	impute	eagle	0.274163	0.219696	0.335823	0.0181505	IMPUTE5 / Eagle
+b	impute	shapeit	0.229943	0.184885	0.280388	0.0217554	IMPUTE5 / SHAPEIT
+b	minimac	beagle	5.41734	5.18819	5.6087	0.0159362	Minimac4 / Beagle
+b	minimac	eagle	0.20357	0.15377	0.256274	-0.000291514	Minimac4 / Eagle
+b	minimac	shapeit	0.171229	0.11144	0.227654	0.00601171	Minimac4 / SHAPEIT
+c	beagle	beagle	0.149546	0.0126569	0.297607	0.155358	Beagle 5.5 / Beagle
+c	beagle	eagle	0.339514	0.20712	0.501495	0.120518	Beagle 5.5 / Eagle
+c	beagle	shapeit	0.229033	0.0855987	0.342882	0.23542	Beagle 5.5 / SHAPEIT
+c	impute	beagle	0.753516	0.623173	0.91016	0.0295543	IMPUTE5 / Beagle
+c	impute	eagle	0.637593	0.511431	0.779168	-0.03206	IMPUTE5 / Eagle
+c	impute	shapeit	0.650476	0.526515	0.77969	0.0786005	IMPUTE5 / SHAPEIT
+c	minimac	beagle	0.0621053	-0.0782398	0.208747	0.271911	Minimac4 / Beagle
+c	minimac	eagle	0.26807	0.106757	0.405624	0.517785	Minimac4 / Eagle
+c	minimac	shapeit	0.0569051	-0.0985096	0.197579	0.380829	Minimac4 / SHAPEIT
+d	beagle	beagle	0.228393	0.0628357	0.424248	0.194562	Beagle 5.5 / Beagle
+d	beagle	eagle	0.310338	0.0987534	0.496185	0.0759316	Beagle 5.5 / Eagle
+d	beagle	shapeit	0.2857	0.125856	0.43583	0.265599	Beagle 5.5 / SHAPEIT
+d	impute	beagle	0.789689	0.617713	0.96049	0.0955549	IMPUTE5 / Beagle
+d	impute	eagle	0.687715	0.499093	0.86674	0.00280654	IMPUTE5 / Eagle
+d	impute	shapeit	0.747497	0.54468	0.922995	0.118943	IMPUTE5 / SHAPEIT
+d	minimac	beagle	-0.0700252	-0.291285	0.141152	0.357057	Minimac4 / Beagle
+d	minimac	eagle	0.0842259	-0.159995	0.334335	0.479847	Minimac4 / Eagle
+d	minimac	shapeit	-0.0920417	-0.329401	0.0682178	0.296818	Minimac4 / SHAPEIT

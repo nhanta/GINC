@@ -1,0 +1,5 @@
+exp=Experiment C
+cohort=GAsP chromosome 19
+region=chr19:240677-1432169
+data_name=GAsP_chr19_10kb_omni_filled_tags.imputed
+recipe_tag=highM_alpha_0.9

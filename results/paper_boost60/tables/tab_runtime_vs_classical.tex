@@ -1,0 +1,24 @@
+% Lean classical vs GINC Ideal (Exp B window). Production data/HGDP/beagle/ untouched.
+% Classical timed job 22629321 (16 CPU threads, Beagle 5.5 jar); GINC rows from tab_exp_b_compute.
+\begin{tabular}{@{}llp{6.6cm}@{}}
+\toprule
+Stage & Wall time & Notes \\
+\midrule
+Classical Beagle phase (chip)
+  & 6.5\,min
+  & Exp~B window \texttt{chr7:101548413-105629677};
+    16 CPU threads; PLINK map from rate file (cummax cM). \\
+Classical Beagle impute
+  & 0.2\,min
+  & Same window; \texttt{gt}=phased chip, \texttt{ref}=panel. \\
+Classical total (phase$+$impute)
+  & ${\sim}$6.7\,min
+  & End-to-end chip$\to$VCF on CPU; not a GPU refine stage. \\
+Ideal train (B1, one process)
+  & ${\sim}$2.7\,h
+  & H100; PBWT Top-$K$ $+$ MLM $+$ Prefer-DS FB (post-imputation). \\
+B2 softblend export / tool pair
+  & ${\sim}$0.5\,h
+  & Cache LOAD; Prefer-DS FB not re-run. \\
+\bottomrule
+\end{tabular}

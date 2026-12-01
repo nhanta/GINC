@@ -1,0 +1,5 @@
+exp=Experiment C
+cohort=GAsP chromosome 19
+region=HGDP chr7
+data_name=HGDP_chr7_50Kb_OMNI_missing.imputed
+recipe_tag=paper

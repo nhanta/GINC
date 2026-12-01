@@ -1,0 +1,5 @@
+exp=Experiment D
+cohort=GAsP chromosome 20
+region=chr20:53567150-54378720
+data_name=GAsP_chr20_20kb_omni_filled_tags.imputed
+recipe_tag=nested_ginc

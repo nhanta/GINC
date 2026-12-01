@@ -1,0 +1,6 @@
+tag	alpha_src	alpha_dst	baseline	ginc_rare	base_rare	delta_pp	n_rare	rare_go
+exp_b_beagle_beagle_srca0500_dsta0000	0.5	0.0	beagle	0.341163	0.341163	0.0000	28283	PASS
+exp_c_impute_beagle_srca0120_dsta0000	0.12	0.0	beagle	0.597778	0.597778	0.0000	7483	PASS
+exp_c_impute_beagle_srca0120_dsta0250	0.12	0.25	beagle	0.603325	0.597778	0.5548	7483	PASS
+exp_c_impute_beagle_srca0120_dsta0500	0.12	0.50	beagle	0.595683	0.597778	-0.2095	7483	FAIL
+exp_c_impute_beagle_srca0120_dsta1000	0.12	1.0	beagle	0.427430	0.597778	-17.0348	7483	FAIL

@@ -1,0 +1,5 @@
+exp=Experiment A
+cohort=1KGP MHC
+region=chr6:25726068-27873204
+data_name=1KGP_MHC_omni.imputed
+recipe_tag=nested_ginc

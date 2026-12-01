@@ -1,0 +1,19 @@
+% Auto-copied from tab_exp_b_compute.tex for paper_boost60 (do not overwrite original).
+% Exp B (HGDP) wall-clock notes. Secondary to accuracy; not a tool speed claim.
+% Hardware: 1× NVIDIA H100 80 GB; N=3300 haps, D≈5.3×10^4 sites, K=64 (Ideal FAST).
+\begin{tabular}{@{}llp{7.2cm}@{}}
+\toprule
+Stage & Wall time & Notes \\
+\midrule
+Ideal train (B1, one process)
+  & ${\sim}$2.7\,h
+  & PBWT Top-$K$ $+$ MLM emission/finetune $+$ LS Prefer-DS FB;
+    MaxMem ${\sim}$125\,GiB. \\
+A1 MLM pretrain (separate)
+  & ${\sim}$0.4\,h
+  & Dominated by VCF confidence parse. \\
+B2 softblend export / tool pair
+  & ${\sim}$0.5\,h
+  & Loads PBWT $+$ Prefer-DS hap caches (LS FB not re-run). \\
+\bottomrule
+\end{tabular}

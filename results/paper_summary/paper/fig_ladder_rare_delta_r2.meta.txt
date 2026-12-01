@@ -1,0 +1,3 @@
+exps=a,b,c,d
+bootstrap=200
+source=results/exp_*/tables/*maf_delta.tsv
