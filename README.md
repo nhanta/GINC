@@ -10,7 +10,7 @@
 ![CPU or CUDA](https://img.shields.io/badge/runs%20on-CPU%20%7C%20CUDA-555.svg)
 
 Code for *GINC: refining uncertain imputed alleles by blending a haplotype-copying decode*<br>
-Van Nhan Ta, Kim Khoa Nguyen and Thi Hong Minh Nguyen. Submitted to *Bioinformatics*.
+Van Nhan Ta, Kim Khoa Nguyen and Thi Hong Minh Nguyen.  Manuscript in preparation for *Bioinformatics*.
 
 </div>
 
@@ -195,7 +195,7 @@ results/                     result tables of Experiments A to D
 
 ## Citation
 
-The paper is under review. Until it is published, please cite:
+The manuscript is in preparation. Until it is published, please cite:
 
 ```bibtex
 @misc{ta_ginc_2026,
